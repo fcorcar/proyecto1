@@ -1,1 +1,3 @@
-print("hola mundo")
+var = "Mundo"
+
+print(f"Hola {var}")
