@@ -1,0 +1,11 @@
+# Ignora todo lo que haya dentro de dir1
+dir1/*
+# Pero NO ignorar este archivo específico
+!dir1/info.txt
+
+# Ignora todos los ficheros .txt que haya dentro de dir2
+dir2/*.txt
+
+# Ignora todos los ficheros .txt en dir3 (subcarpetas inclusive)
+dir3/**/*.txt
+
